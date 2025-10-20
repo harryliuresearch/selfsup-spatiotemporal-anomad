@@ -1,0 +1,5 @@
+
+prometheus:
+  endpoint: "http://prometheus:9090/api/v1/query_range"
+otel:
+  logs_path: "/var/log/otel.jsonl"

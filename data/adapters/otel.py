@@ -1,0 +1,6 @@
+
+# Toy stub for OpenTelemetry JSONL logs
+def load_jsonl(path):
+    with open(path, "r", encoding="utf-8") as f:
+        for line in f:
+            yield line.strip()

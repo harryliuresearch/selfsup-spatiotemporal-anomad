@@ -1,0 +1,27 @@
+
+seed: 7
+device: "cpu"
+epochs_pretrain: 3
+epochs_embed: 1
+batch_size: 32
+learning_rate: 0.001
+
+data:
+  kind: "synthetic_multi"
+  T: 300
+  seq_len: 48
+  feature_dim: 10
+  anomaly_rate: 0.07
+
+model:
+  d_model: 64
+  nhead: 4
+  num_layers: 2
+  proj_dim: 32
+  mask_ratio: 0.15
+
+losses:
+  contrastive_tau: 0.2
+
+eval:
+  threshold: "auto"

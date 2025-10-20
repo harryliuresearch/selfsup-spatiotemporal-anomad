@@ -1,0 +1,6 @@
+
+version: "3.8"
+services:
+  selfsup:
+    build: .
+    container_name: selfsup_spatiotemporal_anomad

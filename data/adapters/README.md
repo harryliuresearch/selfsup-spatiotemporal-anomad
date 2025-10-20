@@ -1,0 +1,1 @@
+Adapters: prometheus.py (query wrapper), otel.py (JSONL log loader).

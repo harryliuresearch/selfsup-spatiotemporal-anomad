@@ -1,0 +1,17 @@
+
+[project]
+name = "selfsup-spatiotemporal-anomad"
+version = "0.1.0"
+description = "Self-Supervised Spatiotemporal Modeling for Anomaly Detection in Cloud-Native Environments"
+readme = "README.md"
+requires-python = ">=3.9"
+dependencies = [
+  "numpy","scipy","pandas","scikit-learn","torch>=2.0.0","pyyaml","tqdm","matplotlib","rich","pydantic","ujson"
+]
+
+[tool.setuptools]
+package-dir = {"" = "src"}
+
+[tool.pytest.ini_options]
+addopts = "-q"
+minversion = "7.0"
